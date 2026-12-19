@@ -1,4 +1,3 @@
-
 # ALQUIMIA HUMANA
 
 ### Para el Desarrollo, Aprendizaje e Innovación Tecnológica — Alves Silva
@@ -40,6 +39,10 @@ crítico, aprendizaje continuo e innovación.
 Experiencia de aprendizaje y facilitación no clínica
 para adultos. No constituye terapia, diagnóstico
 ni tratamiento psicológico o psiquiátrico.
+
+## Función de este repositorio
+
+Este repositorio público es exclusivamente la presentación institucional de la cuenta. No contiene la aplicación ni se utiliza para compilar, desplegar o desarrollar el proyecto. El desarrollo se centraliza en un único repositorio privado, con acceso autorizado.
 
 ## Estado del proyecto
 
