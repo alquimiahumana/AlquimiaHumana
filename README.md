@@ -3,87 +3,49 @@
 
 ### Para el Desarrollo, Aprendizaje e Innovación Tecnológica — Alves Silva
 
----
-
 ## Identidad institucional
 
-Alquimia Humana es un ecosistema de desarrollo personal,
-aprendizaje aplicado e innovación tecnológica, orientado
-a fortalecer la autonomía, la responsabilidad personal
-y la capacidad de dirigir las propias decisiones.
+Alquimia Humana es un ecosistema de aprendizaje
+aplicado, desarrollo personal e innovación tecnológica,
+orientado a fortalecer la autonomía, la responsabilidad
+y la dirección personal.
 
-## Propósito
+## Programa formativo
 
-Integrar conocimiento, metodología, práctica y tecnología
-en experiencias estructuradas de aprendizaje para adultos.
+Punto de Partida — Dirección Propia.
 
-## Ecosistema
+## Metodología y herramientas
 
-- Programas de aprendizaje aplicado.
 - Metodología A.C.T.I.V.A.
 - Modelo de práctica 3P.
+- Diario de Práctica Personal.
 - Laboratorio de Práctica.
+- Portafolio de Práctica Personal.
+
+## Ecosistema tecnológico
+
+- Plataforma digital de aprendizaje.
 - Biblioteca de conocimiento.
 - Herramientas digitales.
-- Portafolio de Práctica Personal.
 - Comunidad de aprendizaje.
-
-## Programa
-
-**Punto de Partida — Dirección Propia**
-
-Una experiencia estructurada de observación, elección,
-práctica, revisión, ajuste y continuidad personal.
-
-## Desarrollo tecnológico
-
-El proyecto contempla la integración de:
-
-- Plataformas digitales de aprendizaje.
-- Sistemas de gestión de contenidos.
-- Herramientas de inteligencia artificial.
-- Infraestructura tecnológica.
-- Sistemas de seguimiento y práctica personal.
-- Gestión documental y control de versiones.
+- Gestión documental y tecnológica.
 
 ## Principios institucionales
 
-- Autonomía.
-- Responsabilidad.
-- Disciplina.
-- Aprendizaje continuo.
-- Pensamiento crítico.
-- Innovación.
-- Rigor metodológico.
+Autonomía, responsabilidad, disciplina, pensamiento
+crítico, aprendizaje continuo e innovación.
 
 ## Alcance
 
-Alquimia Humana tiene carácter educativo y de facilitación
-no clínica. No constituye terapia, diagnóstico ni
-tratamiento psicológico o psiquiátrico.
+Experiencia de aprendizaje y facilitación no clínica
+para adultos. No constituye terapia, diagnóstico
+ni tratamiento psicológico o psiquiátrico.
 
 ## Estado del proyecto
 
-En desarrollo y consolidación tecnológica e institucional.
+En desarrollo y consolidación institucional y tecnológica.
 
 ---
 
-**Alquimia Humana — Alves Silva**
-
+Alquimia Humana — Alves Silva
 New York, United States.
-
-
-<!--
-**alquimiahumana/AlquimiaHumana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
